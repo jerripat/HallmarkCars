@@ -1,0 +1,107 @@
+
+body {
+
+    font-family: Arial, sans-serif;
+}
+.card {
+    width: 50%;
+    margin: 1.5rem auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    display: inline-flex;
+}
+.myheader {
+    background-color: rgb(124 89 89 / 0.37);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+#myCarousel {
+  width: max(50%, 450px);
+  margin: 1.5rem auto 0;
+    margin-bottom: 1.5rem;
+    border: 1px solid white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+}
+
+#myCarousel img {
+  display: block;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+#myCarousel .carousel-control-prev,
+#myCarousel .carousel-control-next {
+  width: 12%;
+}
+
+#myCarousel .carousel-control-prev-icon,
+#myCarousel .carousel-control-next-icon {
+  background-size: 70% 70%;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.6));
+}
+
+#myCarousel .carousel-inner {
+  border-radius: 16px;
+}
+#myForm {
+    margin: 2rem auto;
+    width: 30%;
+    padding: 20px;
+    background-color: #7a7878;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.changeBackground{
+    color: white;
+    height: 100%;
+    width: 100%;
+    background-color: #7a7878;
+    padding: 20px;
+}
+.section1 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 50vh;
+  padding-left: 2rem;
+    background-color: rgb(152 143 143 / 0.37);
+}
+.section2 {
+    background-color: rgb(98 115 156 / 0.33);
+    padding:10px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+
+}
+.section2 img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 10px;
+    border: 5px solid #135c08;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+}
+
+.section2 h1 {
+    Position: relative;
+    display: flex;
+    margin-left: 20px;
+}
+
+#hallmark {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    color: white;
+}
